@@ -78,7 +78,8 @@ Dans l'assurance automobile, acquérir un nouveau client coûte souvent plus che
 ## Structure du Projet
 
 ├── data/
-│   ├── autoinsurance_churn.csv         # Jeu de données source ((https://www.kaggle.com/code/merishnasuwal/predicting-customer-churn-   │   │                                        for-auto-insurance-ml)  )
+│   ├── autoinsurance_churn.csv         # ((https://www.kaggle.com/code/merishnasuwal/predicting-customer-churn- 
+│   │                                        for-auto-insurance-ml)  )
 │   └── predictions_test_rf.csv         # Prédictions Random Forest sur le jeu de test
 ├── notebooks/
 │   └── churn_project.ipynb             # EDA, prétraitement, modélisation et évaluation
