@@ -81,5 +81,5 @@ Dans l'assurance automobile, acquérir un nouveau client coûte souvent plus che
 ```text
 ├── churn_project.ipynb                     # EDA, prétraitement, modélisation et évaluation
 ├── Presentation_churn_assurance_auto.pptx  # Présentation des résultats et recommandations
-├── .gitignore                         
+├── .gitignore                        
 └── README.md                               # Documentation complète du projet                                
