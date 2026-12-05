@@ -15,7 +15,8 @@ Dans l'assurance automobile, acquérir un nouveau client coûte souvent plus che
 
 ## Données et Méthodologie (Sans Fuite d'Information)
 
-- **Source :** Kaggle (*Predicting Customer Churn for Auto Insurance – ML*).
+- **Source des données :** [Predicting Customer Churn for Auto Insurance – ML (Kaggle)](https://www.kaggle.com/code/merishnasuwal/predicting-customer-churn-for-auto-insurance-ml).
+- **Gestion des fichiers volumineux :** Le jeu de données `autoinsurance_churn.csv` (et les éventuels exports volumineux comme `predictions_test_rf.csv`) n'est pas versionné directement sur GitHub afin de respecter la limite de 100 Mo par fichier. Il est à télécharger depuis Kaggle et à placer dans le dossier `data/` en local.
 - **Volumétrie & déséquilibre :** 1,68 million de clients avec un taux de *churn* de **11,5 %** (classes déséquilibrées, rendant l'*accuracy* seule trompeuse).
 - **Split par foyer :** Découpage **70 % / 30 %** effectué en premier par foyer (`address_id`), garantissant **0 adresse commune** entre l'entraînement et le test :
   - **Train :** 1 176 590 clients (70 %, 11,5 % de *churn*)
@@ -77,13 +78,15 @@ Dans l'assurance automobile, acquérir un nouveau client coûte souvent plus che
 
 ## Structure du Projet
 
+```text
+GLM_/
 ├── data/
-│   ├── autoinsurance_churn.csv         
-│   └── predictions_test_rf.csv       
+│   ├── autoinsurance_churn.csv             
+│   └── predictions_test_rf.csv             
 ├── notebooks/
-│   └── churn_project.ipynb            
+│   └── churn_project.ipynb                 
 ├── reports/
-│   ├── Rapport_churn_assurance_auto.pdf
-│   └── Presentation_churn_assurance_auto.pptx
-├── .gitignore
-└── README.md
+│   ├── Rapport_churn_assurance_auto.pdf     
+│   └── Presentation_churn_assurance_auto.pptx 
+├── .gitignore                              
+└── README.md                                
