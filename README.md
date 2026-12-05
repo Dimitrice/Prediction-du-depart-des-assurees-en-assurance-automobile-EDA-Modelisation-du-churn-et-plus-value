@@ -79,14 +79,7 @@ Dans l'assurance automobile, acquérir un nouveau client coûte souvent plus che
 ## Structure du Projet
 
 ```text
-GLM_/
-├── data/
-│   ├── autoinsurance_churn.csv             
-│   └── predictions_test_rf.csv             
-├── notebooks/
-│   └── churn_project.ipynb                 
-├── reports/
-│   ├── Rapport_churn_assurance_auto.pdf     
-│   └── Presentation_churn_assurance_auto.pptx 
-├── .gitignore                              
-└── README.md                                
+├── churn_project.ipynb                     # EDA, prétraitement, modélisation et évaluation
+├── Presentation_churn_assurance_auto.pptx  # Présentation des résultats et recommandations
+├── .gitignore                              # Exclusion du jeu de données (> 100 Mo) et des fichiers temporaires
+└── README.md                               # Documentation complète du projet                                
