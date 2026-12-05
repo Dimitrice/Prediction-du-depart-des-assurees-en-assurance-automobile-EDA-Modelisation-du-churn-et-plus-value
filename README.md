@@ -78,6 +78,9 @@ Dans l'assurance automobile, acquérir un nouveau client coûte souvent plus che
 ## Structure du Projet
 
 ```text
-├── Presentation_churn_assurance_auto_2.pptx  # Présentation des résultats et recommandations
-├── README.md
-└── .gitignore
+├── data/                       
+├── notebooks/
+│   └── prediction_churn_auto.ipynb 
+├── reports/                   
+├── .gitignore
+└── README.md
